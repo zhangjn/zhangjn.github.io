@@ -1,11 +1,11 @@
 {
-    "Version": "V2.8.2",
-    "LastVersion": "V2.8.1",
-    "DownloadUrl": "https://hdt.akspeedy.com/V2.8.2.7z",
-    "FullDownloadUrl": "https://hdt.akspeedy.com/V2.8.2_Full.7z",
-    "ArticleUrl": "https://www.bilibili.com/opus/1266710083288432672",
-    "MD5": "03dd2e51692c3b1086b344ea87ff14dc",
-    "FullMD5": "9dcee35bd66b373f1c694ed0797f953b",
+    "Version": "V2.8.3",
+    "LastVersion": "V2.8.2",
+    "DownloadUrl": "https://hdt.akspeedy.com/V2.8.3.7z",
+    "FullDownloadUrl": "https://hdt.akspeedy.com/V2.8.3_Full.7z",
+    "ArticleUrl": "https://www.bilibili.com/opus/1274476496515235847",
+    "MD5": "f56f6304b5410eaf08eedaab1598f914",
+    "FullMD5": "f56f6304b5410eaf08eedaab1598f914",
     "NewAutoUpdate": true,
     "ChunkCount": 1
 }
